@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethereal SaaS Login</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LEFT PANEL -->
+        <div class="left">
+            <div class="overlay"></div>
+
+            <div class="logo">Giga Nexus studio</div>
+
+            <div class="slider" id="slider">
+
+                <div class="slide active">
+                    <div class="lottie" id="lottie1"></div>
+                    <h3>Smart Attendance</h3>
+                    <p>AI-powered face recognition system</p>
+                </div>
+
+                <div class="slide">
+                    <div class="lottie" id="lottie2"></div>
+                    <h3>Secure Access</h3>
+                    <p>End-to-end encrypted authentication</p>
+                </div>
+
+                <div class="slide">
+                    <div class="lottie" id="lottie3"></div>
+                    <h3>Live Analytics</h3>
+                    <p>Track attendance in real-time</p>
+                </div>
+
+            </div>
+
+            <div class="dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="right">
+
+            <div class="form-box">
+                <h1>Welcome Back</h1>
+                <p>Login to your dashboard</p>
+
+                <form id="loginForm">
+                    <input type="email" placeholder="Email address" required>
+                    <input type="password" placeholder="Password" required>
+
+                    <div class="row">
+                        <label><input type="checkbox"> Remember me</label>
+                        <a href="#">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="btn">Sign In</button>
+                </form>
+
+            </div>
+
+        </div>
+
+        <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Attendance - Giga Nexus</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="stitch-container">
+
+        <!-- SIDEBAR -->
+        <aside class="stitch-sidebar">
+            <div class="sidebar-header">
+                <div class="logo-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <span class="logo-text">Giga Nexus</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-card active">
+                    <div class="nav-icon"><i class="fas fa-calendar-check"></i></div>
+                    <div class="nav-content">
+                        <span class="nav-title">Attendance</span>
+                        <span class="nav-subtitle">Daily overview</span>
+                    </div>
+                </a>
+
+                <a href="#" class="nav-card">
+                    <div class="nav-icon"><i class="fas fa-users"></i></div>
+                    <div class="nav-content">
+                        <span class="nav-title">Employees</span>
+                        <span class="nav-subtitle">52 members</span>
+                    </div>
+                </a>
+
+                <a href="#" class="nav-card">
+                    <div class="nav-icon"><i class="fas fa-chart-pie"></i></div>
+                    <div class="nav-content">
+                        <span class="nav-title">Analytics</span>
+                        <span class="nav-subtitle">Reports & insights</span>
+                    </div>
+                </a>
+
+                <a href="#" class="nav-card">
+                    <div class="nav-icon"><i class="fas fa-cog"></i></div>
+                    <div class="nav-content">
+                        <span class="nav-title">Settings</span>
+                        <span class="nav-subtitle">Preferences</span>
+                    </div>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="index.html" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="stitch-main">
+            <!-- HEADER -->
+            <header class="stitch-header">
+                <div class="header-left">
+                    <h1>Good morning! 👋</h1>
+                    <p class="header-date">Tuesday, April 29, 2026</p>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search employees...">
+                    </div>
+                    <button class="icon-btn"><i class="fas fa-bell"></i></button>
+                    <div class="user-avatar">AD</div>
+                </div>
+            </header>
+
+            <!-- STATS ROW -->
+            <div class="stats-row">
+                <div class="stat-card stitch-card">
+                    <div class="stat-header">
+                        <div class="stat-icon-box present">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="stat-trend up">+12%</span>
+                    </div>
+                    <h3 class="stat-value">42</h3>
+                    <p class="stat-label">Present Today</p>
+                    <div class="stat-bar">
+                        <div class="stat-progress" style="width: 84%"></div>
+                    </div>
+                </div>
+
+                <div class="stat-card stitch-card">
+                    <div class="stat-header">
+                        <div class="stat-icon-box absent">
+                            <i class="fas fa-times"></i>
+                        </div>
+                        <span class="stat-trend down">-5%</span>
+                    </div>
+                    <h3 class="stat-value">5</h3>
+                    <p class="stat-label">Absent</p>
+                    <div class="stat-bar">
+                        <div class="stat-progress" style="width: 10%"></div>
+                    </div>
+                </div>
+
+                <div class="stat-card stitch-card">
+                    <div class="stat-header">
+                        <div class="stat-icon-box late">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <span class="stat-trend up">+3%</span>
+                    </div>
+                    <h3 class="stat-value">3</h3>
+                    <p class="stat-label">Late Arrivals</p>
+                    <div class="stat-bar">
+                        <div class="stat-progress" style="width: 6%"></div>
+                    </div>
+                </div>
+
+                <div class="stat-card stitch-card">
+                    <div class="stat-header">
+                        <div class="stat-icon-box leave">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <span class="stat-trend neutral">0%</span>
+                    </div>
+                    <h3 class="stat-value">2</h3>
+                    <p class="stat-label">On Leave</p>
+                    <div class="stat-bar">
+                        <div class="stat-progress" style="width: 4%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ATTENDANCE TABLE -->
+            <section class="table-section">
+                <div class="section-header">
+                    <h2>Today's Attendance</h2>
+                    <div class="section-actions">
+                        <button class="filter-btn">
+                            <i class="fas fa-filter"></i>
+                            Filter
+                        </button>
+                        <button class="export-btn">
+                            <i class="fas fa-download"></i>
+                            Export
+                        </button>
+                    </div>
+                </div>
+
+                <div class="stitch-table-wrapper">
+                    <table class="stitch-table">
+                        <thead>
+                            <tr>
+                                <th>Employee</th>
+                                <th>Department</th>
+                                <th>Check In</th>
+                                <th>Check Out</th>
+                                <th>Status</th>
+                                <th>Hours</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="employee-cell">
+                                        <div class="employee-avatar" style="background: linear-gradient(135deg, #FF6B6B, #FF8E53);">JD</div>
+                                        <div class="employee-details">
+                                            <span class="employee-name">John Doe</span>
+                                            <span class="employee-id">EMP-001</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="dept-tag engineering">Engineering</span></td>
+                                <td>09:00 AM</td>
+                                <td>06:00 PM</td>
+                                <td><span class="status-badge present">Present</span></td>
+                                <td class="hours">9h 00m</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="employee-cell">
+                                        <div class="employee-avatar" style="background: linear-gradient(135deg, #4ECDC4, #44A08D);">AS</div>
+                                        <div class="employee-details">
+                                            <span class="employee-name">Alice Smith</span>
+                                            <span class="employee-id">EMP-002</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="dept-tag marketing">Marketing</span></td>
+                                <td>08:55 AM</td>
+                                <td>05:30 PM</td>
+                                <td><span class="status-badge present">Present</span></td>
+                                <td class="hours">8h 35m</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="employee-cell">
+                                        <div class="employee-avatar" style="background: linear-gradient(135deg, #A8E6CF, #88D8B0);">BJ</div>
+                                        <div class="employee-details">
+                                            <span class="employee-name">Bob Johnson</span>
+                                            <span class="employee-id">EMP-003</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="dept-tag sales">Sales</span></td>
+                                <td>09:15 AM</td>
+                                <td>--</td>
+                                <td><span class="status-badge late">Late</span></td>
+                                <td class="hours">--</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="employee-cell">
+                                        <div class="employee-avatar" style="background: linear-gradient(135deg, #FF8E53, #FF6B6B);">CW</div>
+                                        <div class="employee-details">
+                                            <span class="employee-name">Carol Williams</span>
+                                            <span class="employee-id">EMP-004</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="dept-tag hr">Human Resources</span></td>
+                                <td>--</td>
+                                <td>--</td>
+                                <td><span class="status-badge absent">Absent</span></td>
+                                <td class="hours">--</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="employee-cell">
+                                        <div class="employee-avatar" style="background: linear-gradient(135deg, #667EEA, #764BA2);">DM</div>
+                                        <div class="employee-details">
+                                            <span class="employee-name">David Miller</span>
+                                            <span class="employee-id">EMP-005</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="dept-tag engineering">Engineering</span></td>
+                                <td>08:45 AM</td>
+                                <td>06:15 PM</td>
+                                <td><span class="status-badge present">Present</span></td>
+                                <td class="hours">9h 30m</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="employee-cell">
+                                        <div class="employee-avatar" style="background: linear-gradient(135deg, #F093FB, #F5576C);">EK</div>
+                                        <div class="employee-details">
+                                            <span class="employee-name">Emma Kelly</span>
+                                            <span class="employee-id">EMP-006</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="dept-tag design">Design</span></td>
+                                <td>09:05 AM</td>
+                                <td>05:45 PM</td>
+                                <td><span class="status-badge present">Present</span></td>
+                                <td class="hours">8h 40m</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="table-footer">
+                    <p>Showing 6 of 52 employees</p>
+                    <div class="pagination">
+                        <button class="page-btn"><i class="fas fa-chevron-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn">...</button>
+                        <button class="page-btn">9</button>
+                        <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
+
+            <div class="dashboard-header">
+                <h1>Daily Attendance</h1>
+                <div class="header-actions">
+                    <input type="date" id="datePicker" class="date-input">
+                    <button class="btn-export"><i class="fas fa-download"></i> Export</button>
+                </div>
+            </div>
+
+            <!-- STATS CARDS -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon present"><i class="fas fa-check-circle"></i></div>
+                    <div class="stat-info">
+                        <h3>Present</h3>
+                        <p class="stat-number">42</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon absent"><i class="fas fa-times-circle"></i></div>
+                    <div class="stat-info">
+                        <h3>Absent</h3>
+                        <p class="stat-number">5</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon late"><i class="fas fa-clock"></i></div>
+                    <div class="stat-info">
+                        <h3>Late</h3>
+                        <p class="stat-number">3</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon leave"><i class="fas fa-calendar-minus"></i></div>
+                    <div class="stat-info">
+                        <h3>On Leave</h3>
+                        <p class="stat-number">2</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ATTENDANCE TABLE -->
+            <div class="table-container">
+                <table class="attendance-table">
+                    <thead>
+                        <tr>
+                            <th>Employee</th>
+                            <th>Department</th>
+                            <th>Check In</th>
+                            <th>Check Out</th>
+                            <th>Status</th>
+                            <th>Hours</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="employee-info">
+                                    <div class="avatar">JD</div>
+                                    <span>John Doe</span>
+                                </div>
+                            </td>
+                            <td>Engineering</td>
+                            <td>09:00 AM</td>
+                            <td>06:00 PM</td>
+                            <td><span class="status present">Present</span></td>
+                            <td>9h</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="employee-info">
+                                    <div class="avatar">AS</div>
+                                    <span>Alice Smith</span>
+                                </div>
+                            </td>
+                            <td>Marketing</td>
+                            <td>08:55 AM</td>
+                            <td>05:30 PM</td>
+                            <td><span class="status present">Present</span></td>
+                            <td>8h 35m</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="employee-info">
+                                    <div class="avatar">BJ</div>
+                                    <span>Bob Johnson</span>
+                                </div>
+                            </td>
+                            <td>Sales</td>
+                            <td>09:15 AM</td>
+                            <td>--</td>
+                            <td><span class="status late">Late</span></td>
+                            <td>--</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="employee-info">
+                                    <div class="avatar">CW</div>
+                                    <span>Carol Williams</span>
+                                </div>
+                            </td>
+                            <td>HR</td>
+                            <td>--</td>
+                            <td>--</td>
+                            <td><span class="status absent">Absent</span></td>
+                            <td>--</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="employee-info">
+                                    <div class="avatar">DM</div>
+                                    <span>David Miller</span>
+                                </div>
+                            </td>
+                            <td>Engineering</td>
+                            <td>08:45 AM</td>
+                            <td>06:15 PM</td>
+                            <td><span class="status present">Present</span></td>
+                            <td>9h 30m</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
